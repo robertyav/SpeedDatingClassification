@@ -1,7 +1,7 @@
 # MATH 251 Final Project: SpeedDatingClassification
 MATH 251 Project to classify matches from speeddating events from 2002-2004.
 
-Date of Submission: 12/14/26
+Date of Submission: 12/10/26
 
 ### Data
 
@@ -17,7 +17,7 @@ We use the Columbia University's Graduate School of Business SpeedDating Dataset
 * Dr. Issa's Slidedecks and reference code
 
 ### File Structure
-**Project Report.doc:** is the final draft of the project report
+**project_report.doc:** is the final draft of the project report
 
 **eda.ipynb:** is the Exploratory Data Analysis of the project
 
@@ -28,3 +28,6 @@ We use the Columbia University's Graduate School of Business SpeedDating Dataset
 **data/speeddating.arff:** contains original arff formatted data, downloaded from OpenML.org
 
 **figures** folder of saved figures from model_comparison_tuned.ipynb.
+
+**MATH 251_ Final Project Presentation_ Speed Dating Classification.pptx** is the midpoint progress EDA Presentation slide deck
+**MATH 251_ Final Project_ Speed Dating Classification EDA.pptx** is the Final Presentation slide deck
