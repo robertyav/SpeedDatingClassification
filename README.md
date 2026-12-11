@@ -30,4 +30,5 @@ We use the Columbia University's Graduate School of Business SpeedDating Dataset
 **figures** folder of saved figures from model_comparison_tuned.ipynb.
 
 **MATH 251_ Final Project Presentation_ Speed Dating Classification.pptx** is the midpoint progress EDA Presentation slide deck
+
 **MATH 251_ Final Project_ Speed Dating Classification EDA.pptx** is the Final Presentation slide deck
